@@ -6,15 +6,12 @@
 POST /auth/signup
 ```
 
-#### Raw data - Type Json
+#### Headers 
+```
+    Content-Type : application/json
+```
 
-| Key| Value |
-|-----------|-------------|
-| name | Any username that must be alphanumeric |
-| email | Any Valid Email |
-| password | Valid Password greater than 8 characters  |
-
-#### Request Example
+#### Body raw
 
 ```
 {
@@ -65,7 +62,12 @@ POST /auth/signup
 POST /auth/login
 ```
 
-#### Request Example
+#### Headers 
+```
+    Content-Type : application/json
+```
+
+#### Body raw
 
 ```
 {
@@ -74,11 +76,6 @@ POST /auth/login
 }
 ```
 
-#### Raw data - Type Json
-| Key| Value|
-|-----------|-------------|
-| email | Email provided during Signup|
-| password | Password Provided during Signup|
 
 #### Response
 | Status Code | Description |
