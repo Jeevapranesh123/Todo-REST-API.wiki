@@ -8,5 +8,5 @@ http://{Domain/Server-ip}/
 
 Available API's
 
-- Authentication
+- [Authentication](Authentication API's)
 - Task
