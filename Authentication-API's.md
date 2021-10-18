@@ -8,7 +8,7 @@ POST /auth/signup
 
 #### Raw data - Type Json
 
-| Attribute | Description |
+| Key| Value |
 |-----------|-------------|
 | name | Any username that must be alphanumeric |
 | email | Any Valid Email |
@@ -56,6 +56,67 @@ POST /auth/signup
 }
 
 ```
+
+### Login API
+
+#### Request 
+
+```
+POST /auth/login
+```
+
+#### Request Example
+
+```
+{
+    "email":"jpranesh14@gmail.com",
+    "password":"abc123"
+}
+```
+
+#### Raw data - Type Json
+| Key| Value|
+|-----------|-------------|
+| email | Email provided during Signup|
+| password | Password Provided during Signup|
+
+#### Response
+| Status Code | Description |
+|-----------|-------------|
+|200| Login Success |
+|401| Password Mismatch or User Not Found |
+
+#### Examples
+
+200 OK
+
+```
+{
+    "Message": "Login Success",
+    "Data": {
+        "Username": "Jeeva14",
+        "Email": "jpranesh14@gmail.com",
+        "Token": "<Authentication Token>"
+    }
+}
+```
+
+403 Forbidden
+
+```
+{
+    "Error": "Password Mismatch"
+}
+
+{
+    "Error": "User Not found"
+}
+
+```
+
+
+
+
 
 
 
