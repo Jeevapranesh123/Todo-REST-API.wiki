@@ -29,6 +29,138 @@ Content-Type       :       application/json
 }
 ```
 
+#### Response
+| Status Code | Description |
+|-----------|-------------|
+|200| Task Added Successfully |
+|401| Invalid Token/Unauthorized |
+|400| Task Already Exist |
+
+#### Examples
+
+200 OK
+
+```
+{
+    "Success": 1,
+    "Message": "Task Added Succesfully",
+    "data": {
+        "Task_id": 1,
+        "Task_Owner": "name",
+        "Email": "example@gmail.com",
+        "Task_Name": "1st task",
+        "due_date": 12345,
+        "completed": false
+    }
+}```
+
+401 Unauthorized
+
+```
+{
+    "Error": "Unauthorized"
+}
+
+```
+
+400 Bad Request 
+```
+{
+    "Error": "Task Already Exist"
+}
+```
+
+### Get Tasks
+
+Gets all the Tasks associated with a User
+
+#### Request 
+```
+POST /todo/tasks
+```
+
+#### HEADERS
+
+```
+Authorization      :       Bearer <Auth Token>
+Content-Type       :       application/json
+```
+
+#### Examples
+
+200 OK
+
+```
+{
+    "Success": 1,
+    "data": [
+        {
+            "_id": 1,
+            "Task_Owner": "name",
+            "Email": "example@gmail.com",
+            "Task_Name": "1st task",
+            "due_date": 12345,
+            "completed": false,
+            "archived": false
+        }
+    ]
+}
+```
+
+401 Unauthorized
+```
+{
+    "Error": "Unauthorized"
+}
+```
+
+### Get Task by id
+
+Get a Single task with Task id
+
+#### Request 
+```
+POST /todo/task/{task_id}
+```
+
+#### HEADERS
+
+```
+Authorization      :       Bearer <Auth Token>
+Content-Type       :       application/json
+```
+#### Examples
+
+200 OK
+
+```
+{
+    "Success": 1,
+    "data": [
+        {
+            "_id": 1,
+            "Task_Owner": "name",
+            "Email": "example@gmail.com",
+            "Task_Name": "1st task",
+            "due_date": 12345,
+            "completed": false,
+            "archived": false
+        }
+    ]
+}
+```
+
+401 Unauthorized
+```
+{
+    "Error": "Unauthorized"
+}
+```
+
+
+
+
+
 
 
 
