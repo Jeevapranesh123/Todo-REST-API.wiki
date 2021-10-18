@@ -1,4 +1,4 @@
-### Add Task
+## Add Task
 
 Add a New Task and Save it to Database
 
@@ -64,7 +64,7 @@ Content-Type       :       application/json
 }
 ```
 
-### Get Tasks
+## Get Tasks
 
 Gets all the Tasks associated with a User
 
@@ -108,7 +108,7 @@ Content-Type       :       application/json
 }
 ```
 
-### Get Task by id
+## Get Task by id
 
 Get a Single task with Task id
 
@@ -151,8 +151,46 @@ Content-Type       :       application/json
 }
 ```
 
+## Get Completed Tasks
+Get all the Completed Tasks associated with a User
 
+#### Request 
+```
+POST /todo/task/complete/{task_id}
+```
 
+#### HEADERS
+
+```
+Authorization      :       Bearer <Auth Token>
+Content-Type       :       application/json
+```
+#### Response Examples
+
+200 Ok
+```
+{
+    "Success": 1,
+    "Message": "Task Completed",
+    "Task_id": 4
+}
+```
+
+400 Bad Request 
+```
+{
+    "Error": "Task Already Completed"
+}
+
+```
+
+401 Unauthorized
+
+```
+{
+    "Error": "Unauthorized"
+}
+```
 
 
 
