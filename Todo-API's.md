@@ -29,14 +29,7 @@ Content-Type       :       application/json
 }
 ```
 
-#### Response
-| Status Code | Description |
-|-----------|-------------|
-|200| Task Added Successfully |
-|401| Invalid Token/Unauthorized |
-|400| Task Already Exist |
-
-#### Examples
+#### Response Examples
 
 200 OK
 
@@ -87,7 +80,7 @@ Authorization      :       Bearer <Auth Token>
 Content-Type       :       application/json
 ```
 
-#### Examples
+#### Response Examples
 
 200 OK
 
@@ -130,7 +123,7 @@ POST /todo/task/{task_id}
 Authorization      :       Bearer <Auth Token>
 Content-Type       :       application/json
 ```
-#### Examples
+#### Response Examples
 
 200 OK
 
