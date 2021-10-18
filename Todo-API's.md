@@ -52,7 +52,8 @@ Content-Type       :       application/json
         "due_date": 12345,
         "completed": false
     }
-}```
+}
+```
 
 401 Unauthorized
 
