@@ -37,8 +37,8 @@ POST /auth/signup
 ```
 {
     "Status": "Signup Success",
-    "User": "Jeeva",
-    "Email": "jpranesh14@gmail.co"
+    "User": "name",
+    "Email": "example@gmail.co"
 }
 ```
 
@@ -69,8 +69,8 @@ POST /auth/login
 
 ```
 {
-    "email":"jpranesh14@gmail.com",
-    "password":"abc123"
+    "email":"example@gmail.com",
+    "password":"example"
 }
 ```
 
@@ -94,8 +94,8 @@ POST /auth/login
 {
     "Message": "Login Success",
     "Data": {
-        "Username": "Jeeva14",
-        "Email": "jpranesh14@gmail.com",
+        "Username": "example",
+        "Email": "example@gmail.com",
         "Token": "<Authentication Token>"
     }
 }
