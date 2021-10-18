@@ -173,8 +173,8 @@ Content-Type       :       application/json
     "data": [
         {
             "_id": 1,
-            "Task_Owner": "jeeva",
-            "Email": "jpranesh14@gmail.com",
+            "Task_Owner": "name",
+            "Email": "example@gmail.com",
             "Task_Name": "1st task",
             "due_date": 12345,
             "completed": true,
@@ -182,8 +182,8 @@ Content-Type       :       application/json
         },
         {
             "_id": 2,
-            "Task_Owner": "jeeva",
-            "Email": "jpranesh14@gmail.com",
+            "Task_Owner": "name",
+            "Email": "example@gmail.com",
             "Task_Name": "2nd task",
             "due_date": 12345,
             "completed": true,
@@ -283,6 +283,117 @@ Content-Type       :       application/json
 ```
 {
     "Error": "Task Already Completed"
+}
+
+{
+    "Error": "Task Not Found"
+}
+
+```
+
+401 Unauthorized
+
+```
+{
+    "Error": "Unauthorized"
+}
+```
+
+## Update Due Date by Task id
+Update the due date for a task with task id
+
+#### Request 
+```
+POST /todo/task/update/duedate/{task_id}
+```
+
+#### HEADERS
+
+```
+Authorization      :       Bearer <Auth Token>
+Content-Type       :       application/json
+```
+#### PARAMS
+
+#### BODY raw 
+```
+{
+    "duedate":5555555559999
+}
+```
+
+#### Response Examples
+
+200 Ok
+```
+{
+    "Success": 1,
+    "Message": "Due Date Updated",
+    "Task_id": 1
+}
+```
+
+400 Bad Request 
+```
+If Due date is lower than the current time
+{
+    "Error": "Due Date Invalid"
+}
+
+{
+    "Error": "Task Not Found"
+}
+
+```
+
+401 Unauthorized
+
+```
+{
+    "Error": "Unauthorized"
+}
+```
+## Update Due Date by Task Name
+Update the due date for a task with task id
+
+#### Request 
+```
+POST /todo/task/update/duedate/{task_id}
+```
+
+#### HEADERS
+
+```
+Authorization      :       Bearer <Auth Token>
+Content-Type       :       application/json
+```
+
+#### PARAMS
+
+#### BODY raw
+```
+{
+    "taskname":"1st Task",
+    "duedate":5555555559999
+}
+```
+
+#### Response Examples
+
+200 Ok
+```
+{
+    "Success": 1,
+    "Message": "Due Date Updated",
+    "Task_id": 1
+}
+```
+
+400 Bad Request 
+```
+If Due date is lower than the current time
+{
+    "Error": "Due Date Invalid"
 }
 
 {
