@@ -10,7 +10,7 @@ POST /auth/signup
 
 | Attribute | Description |
 |-----------|-------------|
-| username | Any username that must be alphanumeric |
+| name | Any username that must be alphanumeric |
 | email | Any Valid Email |
 | password | Valid Password greater than 8 characters  |
 
