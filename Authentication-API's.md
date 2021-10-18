@@ -11,6 +11,8 @@ POST /auth/signup
     Content-Type : application/json
 ```
 
+#### PARAMS
+
 #### Body raw
 
 ```
@@ -66,6 +68,8 @@ POST /auth/login
 ```
     Content-Type : application/json
 ```
+
+#### PARAMS
 
 #### Body raw
 
