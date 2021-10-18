@@ -358,7 +358,7 @@ Update the due date for a task with task id
 
 #### Request 
 ```
-POST /todo/task/update/duedate/{task_id}
+POST /todo/task/update/duedate
 ```
 
 #### HEADERS
@@ -410,8 +410,102 @@ If Due date is lower than the current time
 }
 ```
 
+## Delete Task by id
+Delete a Task with Task id
 
+#### Request 
+```
+POST /todo/task/delete/{task_id}
+```
 
+#### HEADERS
+
+```
+Authorization      :       Bearer <Auth Token>
+Content-Type       :       application/json
+```
+
+#### Response Examples
+
+200 Ok
+
+```
+{
+    "Success": 1,
+    "Message": "Task deleted successfully",
+    "Task_id": 1
+}
+```
+
+400 Bad Request
+```
+{
+    "Error": "Task Already Archived"
+}
+{
+    "Error": "Task Not Found"
+}
+```
+
+401 Unauthorized
+```
+{
+    "Error": "Unauthorized"
+}
+```
+
+## Delete Task by Task Name
+Delete a Task with Task Name
+
+#### Request 
+```
+POST /todo/task/delete
+```
+
+#### HEADERS
+
+```
+Authorization      :       Bearer <Auth Token>
+Content-Type       :       application/json
+```
+
+#### PARAMS
+
+#### BODY raw
+```
+{
+    "taskname":"1st Task"
+}
+```
+
+#### Response Examples
+
+200 Ok
+
+```
+{
+    "Success": 1,
+    "Message": "Task deleted successfully",
+    "Task_id": 1
+}
+```
+
+400 Bad Request
+```
+{
+    "Error": "Task Already Archived"
+}
+{
+    "Error": "Task Not Found"
+}
+```
+
+401 Unauthorized
+```
+{
+    "Error": "Unauthorized"
+}
+```
 
 
 
