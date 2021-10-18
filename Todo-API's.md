@@ -13,15 +13,22 @@ POST /todo/task/add
 
 #### HEADERS
 
+```
+Authorization      :       Bearer <Auth Token>
+Content-Type       :       application/json
+```
+
 #### PARAMS
 
 #### BODY raw 
+
 ```
 {
     "taskname":"1st Task",
     "due_date":12345
 }
 ```
+
 
 
 
