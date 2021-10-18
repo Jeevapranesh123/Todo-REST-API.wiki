@@ -150,9 +150,57 @@ Content-Type       :       application/json
     "Error": "Unauthorized"
 }
 ```
-
 ## Get Completed Tasks
-Get all the Completed Tasks associated with a User
+Get the all the Completed Tasks Associated with a User
+
+#### Request 
+```
+POST /todo/tasks/completed
+```
+
+#### HEADERS
+
+```
+Authorization      :       Bearer <Auth Token>
+Content-Type       :       application/json
+```
+#### Response Examples
+
+200 Ok
+```
+{
+    "Success": 1,
+    "data": [
+        {
+            "_id": 1,
+            "Task_Owner": "jeeva",
+            "Email": "jpranesh14@gmail.com",
+            "Task_Name": "1st task",
+            "due_date": 12345,
+            "completed": true,
+            "archived": false
+        },
+        {
+            "_id": 2,
+            "Task_Owner": "jeeva",
+            "Email": "jpranesh14@gmail.com",
+            "Task_Name": "2nd task",
+            "due_date": 12345,
+            "completed": true,
+            "archived": false
+        },]
+}
+```
+
+401 Unauthorized
+```
+{
+    "Error": "Unauthorized"
+}
+```
+
+## Update Task by id
+Complete a Task with Task id
 
 #### Request 
 ```
@@ -182,6 +230,10 @@ Content-Type       :       application/json
     "Error": "Task Already Completed"
 }
 
+{
+    "Error": "Task Not Found"
+}
+
 ```
 
 401 Unauthorized
@@ -191,6 +243,63 @@ Content-Type       :       application/json
     "Error": "Unauthorized"
 }
 ```
+
+## Update Task by Name
+Complete a Task with Taskname
+
+#### Request 
+```
+POST /todo/task/complete/{task_id}
+```
+
+#### HEADERS
+
+```
+Authorization      :       Bearer <Auth Token>
+Content-Type       :       application/json
+```
+
+#### PARAMS
+
+#### BODY raw
+```
+{
+    "taskname":"1st Task"
+}
+```
+
+#### Response Examples
+
+200 Ok
+```
+{
+    "Success": 1,
+    "Message": "Task Completed",
+    "Task_id": 4
+}
+```
+
+400 Bad Request 
+```
+{
+    "Error": "Task Already Completed"
+}
+
+{
+    "Error": "Task Not Found"
+}
+
+```
+
+401 Unauthorized
+
+```
+{
+    "Error": "Unauthorized"
+}
+```
+
+
 
 
 
